@@ -6108,5 +6108,39 @@
     "prodotto": "GRANO TENERO FINO ROSSO",
     "premio_bologna_giorgione": 30.0,
     "fonte": "PDF (PDT  PMG.pdf)"
+  },
+  {
+    "data": "2026-12-21",
+    "scadenza": "lug-27",
+    "prezzo": 300.0,
+    "tipo": "PDT",
+    "prodotto": "GRANO DURO",
+    "fonte": "PDF (PDT  PMG.pdf)"
+  },
+  {
+    "data": "2026-12-21",
+    "scadenza": "lug-28",
+    "prezzo": 260.0,
+    "tipo": "PDT",
+    "prodotto": "GRANO DURO",
+    "fonte": "PDF (PDT  PMG.pdf)"
+  },
+  {
+    "data": "2026-12-21",
+    "scadenza": "lug-27",
+    "prezzo": 216.0,
+    "tipo": "PDT",
+    "prodotto": "GRANO TENERO FINO ROSSO",
+    "premio_bologna_giorgione": 30.0,
+    "fonte": "PDF (PDT  PMG.pdf)"
+  },
+  {
+    "data": "2026-12-21",
+    "scadenza": "lug-27",
+    "prezzo": 194.0,
+    "tipo": "PMG",
+    "prodotto": "GRANO TENERO FINO ROSSO",
+    "premio_bologna_giorgione": 30.0,
+    "fonte": "PDF (PDT  PMG.pdf)"
   }
 ]
